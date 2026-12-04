@@ -1,0 +1,1013 @@
+[
+ {
+  "slug": "isles24-fig-render17",
+  "file": "isles24-fig-render17.py",
+  "title": "isles24-fig-render17",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3",
+   "alisaremi/isles24-fig-stats"
+  ],
+  "lastRun": "2026-12-01T17:28:36.8172191Z"
+ },
+ {
+  "slug": "isles24-fig-render16",
+  "file": "isles24-fig-render16.py",
+  "title": "isles24-fig-render16",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3",
+   "alisaremi/isles24-fig-stats"
+  ],
+  "lastRun": "2026-12-01T17:28:39.5115743Z"
+ },
+ {
+  "slug": "isles24-fig-stats",
+  "file": "isles24-fig-stats.py",
+  "title": "isles24-fig-stats",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-ksw-c0",
+   "alisaremi/isles24-ksw-c1",
+   "alisaremi/isles24-ksw-c2",
+   "alisaremi/isles24-ksw-c3",
+   "alisaremi/isles24-fig-data3"
+  ],
+  "lastRun": "2026-12-01T17:28:41.8483842Z"
+ },
+ {
+  "slug": "isles24-fig-render15",
+  "file": "isles24-fig-render15.py",
+  "title": "isles24-fig-render15",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:43.7661494Z"
+ },
+ {
+  "slug": "isles24-fig-render14",
+  "file": "isles24-fig-render14.py",
+  "title": "isles24-fig-render14",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:45.6704275Z"
+ },
+ {
+  "slug": "isles24-fig-dwireg-qc",
+  "file": "isles24-fig-dwireg-qc.py",
+  "title": "isles24-fig-dwireg-qc",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:47.6095187Z"
+ },
+ {
+  "slug": "isles24-fig-dwireg",
+  "file": "isles24-fig-dwireg.py",
+  "title": "isles24-fig-dwireg",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:49.4309648Z"
+ },
+ {
+  "slug": "isles24-fig-render13",
+  "file": "isles24-fig-render13.py",
+  "title": "isles24-fig-render13",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:51.4285052Z"
+ },
+ {
+  "slug": "isles24-fig-render12",
+  "file": "isles24-fig-render12.py",
+  "title": "isles24-fig-render12",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:53.8842866Z"
+ },
+ {
+  "slug": "isles24-fig-render11",
+  "file": "isles24-fig-render11.py",
+  "title": "isles24-fig-render11",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:56.5152923Z"
+ },
+ {
+  "slug": "isles24-fig-render10",
+  "file": "isles24-fig-render10.py",
+  "title": "isles24-fig-render10",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:28:58.9762483Z"
+ },
+ {
+  "slug": "isles24-fig-render9",
+  "file": "isles24-fig-render9.py",
+  "title": "isles24-fig-render9",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:29:00.8691343Z"
+ },
+ {
+  "slug": "isles24-fig-render8",
+  "file": "isles24-fig-render8.py",
+  "title": "isles24-fig-render8",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:29:02.7386361Z"
+ },
+ {
+  "slug": "isles24-fig-render7",
+  "file": "isles24-fig-render7.py",
+  "title": "isles24-fig-render7",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:29:05.2305229Z"
+ },
+ {
+  "slug": "isles24-fig-render6",
+  "file": "isles24-fig-render6.py",
+  "title": "isles24-fig-render6",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:29:08.816244Z"
+ },
+ {
+  "slug": "isles24-fig-render5",
+  "file": "isles24-fig-render5.py",
+  "title": "isles24-fig-render5",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3",
+   "alisaremi/isles24-fig-cases3"
+  ],
+  "lastRun": "2026-12-01T17:29:11.7648216Z"
+ },
+ {
+  "slug": "isles24-fig-cases3",
+  "file": "isles24-fig-cases3.py",
+  "title": "isles24-fig-cases3",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-ksw-c0",
+   "alisaremi/isles24-ksw-c1",
+   "alisaremi/isles24-ksw-c2",
+   "alisaremi/isles24-ksw-c3"
+  ],
+  "lastRun": "2026-12-01T17:29:15.6985314Z"
+ },
+ {
+  "slug": "isles24-fig-render4",
+  "file": "isles24-fig-render4.py",
+  "title": "isles24-fig-render4",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3"
+  ],
+  "lastRun": "2026-12-01T17:29:17.7903664Z"
+ },
+ {
+  "slug": "isles24-fig-render3",
+  "file": "isles24-fig-render3.py",
+  "title": "isles24-fig-render3",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2",
+   "alisaremi/isles24-fig-data3"
+  ],
+  "lastRun": "2026-12-01T17:29:19.6323906Z"
+ },
+ {
+  "slug": "isles24-fig-data3",
+  "file": "isles24-fig-data3.py",
+  "title": "isles24-fig-data3",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-ksw-c0",
+   "alisaremi/isles24-ksw-c1",
+   "alisaremi/isles24-ksw-c2",
+   "alisaremi/isles24-ksw-c3"
+  ],
+  "lastRun": "2026-12-01T17:29:21.602028Z"
+ },
+ {
+  "slug": "isles24-fig-render2",
+  "file": "isles24-fig-render2.py",
+  "title": "isles24-fig-render2",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case",
+   "alisaremi/isles24-fig-cases2"
+  ],
+  "lastRun": "2026-12-01T17:29:23.466499Z"
+ },
+ {
+  "slug": "isles24-fig-cases2",
+  "file": "isles24-fig-cases2.py",
+  "title": "isles24-fig-cases2",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-ksw-c0",
+   "alisaremi/isles24-ksw-c1",
+   "alisaremi/isles24-ksw-c2",
+   "alisaremi/isles24-ksw-c3"
+  ],
+  "lastRun": "2026-12-01T17:29:25.1411863Z"
+ },
+ {
+  "slug": "isles24-fig-render",
+  "file": "isles24-fig-render.py",
+  "title": "isles24-fig-render",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-fig-data",
+   "alisaremi/isles24-fig-case"
+  ],
+  "lastRun": "2026-12-01T17:29:27.1441601Z"
+ },
+ {
+  "slug": "isles24-fig-case",
+  "file": "isles24-fig-case.py",
+  "title": "isles24-fig-case",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:29.2185502Z"
+ },
+ {
+  "slug": "isles24-fig-data",
+  "file": "isles24-fig-data.py",
+  "title": "isles24-fig-data",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-ksw-c0",
+   "alisaremi/isles24-ksw-c1",
+   "alisaremi/isles24-ksw-c2",
+   "alisaremi/isles24-ksw-c3"
+  ],
+  "lastRun": "2026-12-01T17:29:31.1359535Z"
+ },
+ {
+  "slug": "isles24-lhu-analysis",
+  "file": "isles24-lhu-analysis.py",
+  "title": "isles24-lhu-analysis",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-lhu-c0",
+   "alisaremi/isles24-lhu-c1",
+   "alisaremi/isles24-lhu-c2",
+   "alisaremi/isles24-lhu-c3"
+  ],
+  "lastRun": "2026-12-01T17:29:34.6575753Z"
+ },
+ {
+  "slug": "isles24-lhu-c3",
+  "file": "isles24-lhu-c3.py",
+  "title": "isles24-lhu-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:36.5885492Z"
+ },
+ {
+  "slug": "isles24-lhu-c2",
+  "file": "isles24-lhu-c2.py",
+  "title": "isles24-lhu-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:38.8626174Z"
+ },
+ {
+  "slug": "isles24-lhu-c1",
+  "file": "isles24-lhu-c1.py",
+  "title": "isles24-lhu-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:41.46427Z"
+ },
+ {
+  "slug": "isles24-lhu-c0",
+  "file": "isles24-lhu-c0.py",
+  "title": "isles24-lhu-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:43.1322871Z"
+ },
+ {
+  "slug": "isles24-lhu-smoke",
+  "file": "isles24-lhu-smoke.py",
+  "title": "isles24-lhu-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:44.6095722Z"
+ },
+ {
+  "slug": "isles24-ksw-analysis",
+  "file": "isles24-ksw-analysis.py",
+  "title": "isles24-ksw-analysis",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-ksw-c0",
+   "alisaremi/isles24-ksw-c1",
+   "alisaremi/isles24-ksw-c2",
+   "alisaremi/isles24-ksw-c3"
+  ],
+  "lastRun": "2026-12-01T17:29:47.6553383Z"
+ },
+ {
+  "slug": "isles24-ksw-c3",
+  "file": "isles24-ksw-c3.py",
+  "title": "isles24-ksw-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:49.4862233Z"
+ },
+ {
+  "slug": "isles24-ksw-c2",
+  "file": "isles24-ksw-c2.py",
+  "title": "isles24-ksw-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:52.361364Z"
+ },
+ {
+  "slug": "isles24-ksw-c1",
+  "file": "isles24-ksw-c1.py",
+  "title": "isles24-ksw-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:57.3630877Z"
+ },
+ {
+  "slug": "isles24-ksw-c0",
+  "file": "isles24-ksw-c0.py",
+  "title": "isles24-ksw-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:29:59.6560813Z"
+ },
+ {
+  "slug": "isles24-ksw-smoke",
+  "file": "isles24-ksw-smoke.py",
+  "title": "isles24-ksw-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:01.2541275Z"
+ },
+ {
+  "slug": "isles24-final-eval",
+  "file": "isles24-final-eval.py",
+  "title": "isles24-final-eval",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-h1-a",
+   "alisaremi/isles24-h1-b",
+   "alisaremi/isles24-j-c0",
+   "alisaremi/isles24-j-c1",
+   "alisaremi/isles24-j-c2",
+   "alisaremi/isles24-j-c3",
+   "alisaremi/isles24-h1-c"
+  ],
+  "lastRun": "2026-12-01T17:30:04.0401764Z"
+ },
+ {
+  "slug": "isles24-j-analysis",
+  "file": "isles24-j-analysis.py",
+  "title": "isles24-j-analysis",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-j-c0",
+   "alisaremi/isles24-j-c1",
+   "alisaremi/isles24-j-c2",
+   "alisaremi/isles24-j-c3"
+  ],
+  "lastRun": "2026-12-01T17:30:05.6711154Z"
+ },
+ {
+  "slug": "isles24-j-c3",
+  "file": "isles24-j-c3.py",
+  "title": "isles24-j-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:07.7279883Z"
+ },
+ {
+  "slug": "isles24-j-c2",
+  "file": "isles24-j-c2.py",
+  "title": "isles24-j-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:09.5095953Z"
+ },
+ {
+  "slug": "isles24-j-c1",
+  "file": "isles24-j-c1.py",
+  "title": "isles24-j-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:11.5654201Z"
+ },
+ {
+  "slug": "isles24-j-c0",
+  "file": "isles24-j-c0.py",
+  "title": "isles24-j-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:14.0896995Z"
+ },
+ {
+  "slug": "isles24-j-smoke",
+  "file": "isles24-j-smoke.py",
+  "title": "isles24-j-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:16.5760066Z"
+ },
+ {
+  "slug": "isles24-h-voxel",
+  "file": "isles24-h-voxel.py",
+  "title": "isles24-h-voxel",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-k3-c0",
+   "alisaremi/isles24-k3-c1",
+   "alisaremi/isles24-k3-c2",
+   "alisaremi/isles24-k3-c3",
+   "alisaremi/isles24-k3-c4"
+  ],
+  "lastRun": "2026-12-01T17:30:18.7420099Z"
+ },
+ {
+  "slug": "isles24-h1-c",
+  "file": "isles24-h1-c.py",
+  "title": "isles24-h1-C",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-k3-c0",
+   "alisaremi/isles24-k3-c1",
+   "alisaremi/isles24-k3-c2",
+   "alisaremi/isles24-k3-c3",
+   "alisaremi/isles24-k3-c4"
+  ],
+  "lastRun": "2026-12-01T17:30:20.6629068Z"
+ },
+ {
+  "slug": "isles24-h1-b",
+  "file": "isles24-h1-b.py",
+  "title": "isles24-h1-B",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-k3-c0",
+   "alisaremi/isles24-k3-c1",
+   "alisaremi/isles24-k3-c2",
+   "alisaremi/isles24-k3-c3",
+   "alisaremi/isles24-k3-c4"
+  ],
+  "lastRun": "2026-12-01T17:30:27.2047011Z"
+ },
+ {
+  "slug": "isles24-h1-a",
+  "file": "isles24-h1-a.py",
+  "title": "isles24-h1-A",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-k3-c0",
+   "alisaremi/isles24-k3-c1",
+   "alisaremi/isles24-k3-c2",
+   "alisaremi/isles24-k3-c3",
+   "alisaremi/isles24-k3-c4"
+  ],
+  "lastRun": "2026-12-01T17:30:28.726979Z"
+ },
+ {
+  "slug": "isles24-h7-c1",
+  "file": "isles24-h7-c1.py",
+  "title": "isles24-h7-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:35.1220062Z"
+ },
+ {
+  "slug": "isles24-k3-c4",
+  "file": "isles24-k3-c4.py",
+  "title": "isles24-k3-c4",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:37.2249072Z"
+ },
+ {
+  "slug": "isles24-h7-c0",
+  "file": "isles24-h7-c0.py",
+  "title": "isles24-h7-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:39.3323295Z"
+ },
+ {
+  "slug": "isles24-h1-smoke",
+  "file": "isles24-h1-smoke.py",
+  "title": "isles24-h1-smoke",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-k3-smoke"
+  ],
+  "lastRun": "2026-12-01T17:30:40.938607Z"
+ },
+ {
+  "slug": "isles24-k3-c3",
+  "file": "isles24-k3-c3.py",
+  "title": "isles24-k3-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:42.8426491Z"
+ },
+ {
+  "slug": "isles24-k3-c2",
+  "file": "isles24-k3-c2.py",
+  "title": "isles24-k3-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:45.3681551Z"
+ },
+ {
+  "slug": "isles24-k3-c1",
+  "file": "isles24-k3-c1.py",
+  "title": "isles24-k3-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:47.0941161Z"
+ },
+ {
+  "slug": "isles24-k3-c0",
+  "file": "isles24-k3-c0.py",
+  "title": "isles24-k3-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:48.5784224Z"
+ },
+ {
+  "slug": "isles24-h7-smoke",
+  "file": "isles24-h7-smoke.py",
+  "title": "isles24-h7-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:50.523082Z"
+ },
+ {
+  "slug": "isles24-k3-smoke",
+  "file": "isles24-k3-smoke.py",
+  "title": "isles24-k3-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:52.4109572Z"
+ },
+ {
+  "slug": "isles24-h-ctaprobe",
+  "file": "isles24-h-ctaprobe.py",
+  "title": "isles24-h-ctaprobe",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:54.3429334Z"
+ },
+ {
+  "slug": "isles24-k1-analysis",
+  "file": "isles24-k1-analysis.py",
+  "title": "isles24-k1-analysis",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/isles24-k1-c0",
+   "alisaremi/isles24-k1-c1",
+   "alisaremi/isles24-k1-c2",
+   "alisaremi/isles24-k1-c3"
+  ],
+  "lastRun": "2026-12-01T17:30:56.2751011Z"
+ },
+ {
+  "slug": "isles24-k1-c3",
+  "file": "isles24-k1-c3.py",
+  "title": "isles24-k1-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:58.0121962Z"
+ },
+ {
+  "slug": "isles24-k1-c2",
+  "file": "isles24-k1-c2.py",
+  "title": "isles24-k1-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:30:59.7450152Z"
+ },
+ {
+  "slug": "isles24-k1-c1",
+  "file": "isles24-k1-c1.py",
+  "title": "isles24-k1-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:02.0573203Z"
+ },
+ {
+  "slug": "isles24-k1-c0",
+  "file": "isles24-k1-c0.py",
+  "title": "isles24-k1-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:04.6165836Z"
+ },
+ {
+  "slug": "isles24-k2-diag",
+  "file": "isles24-k2-diag.py",
+  "title": "isles24-k2-diag",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:07.130785Z"
+ },
+ {
+  "slug": "isles24-k1-smoke",
+  "file": "isles24-k1-smoke.py",
+  "title": "isles24-k1-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:09.0719822Z"
+ },
+ {
+  "slug": "paper2-tier1-figures",
+  "file": "paper2-tier1-figures.ipynb",
+  "title": "paper2-tier1-figures",
+  "isPrivate": true,
+  "dataSources": [
+   "alisaremi/paper2-tier1-figure-data"
+  ],
+  "lastRun": "2026-12-01T17:31:11.296929Z"
+ },
+ {
+  "slug": "isles24-nwu2-c4",
+  "file": "isles24-nwu2-c4.py",
+  "title": "isles24-nwu2-c4",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:14.2104554Z"
+ },
+ {
+  "slug": "isles24-nwu2-c3",
+  "file": "isles24-nwu2-c3.py",
+  "title": "isles24-nwu2-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:16.9166016Z"
+ },
+ {
+  "slug": "isles24-nwu2-c2",
+  "file": "isles24-nwu2-c2.py",
+  "title": "isles24-nwu2-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:18.9578035Z"
+ },
+ {
+  "slug": "isles24-nwu2-c1",
+  "file": "isles24-nwu2-c1.py",
+  "title": "isles24-nwu2-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:20.6017093Z"
+ },
+ {
+  "slug": "isles24-nwu2-c0",
+  "file": "isles24-nwu2-c0.py",
+  "title": "isles24-nwu2-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:22.8992703Z"
+ },
+ {
+  "slug": "isles24-nwu2-smoke",
+  "file": "isles24-nwu2-smoke.py",
+  "title": "isles24-nwu2-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:24.4036817Z"
+ },
+ {
+  "slug": "isles24-render2",
+  "file": "isles24-render2.py",
+  "title": "isles24-render2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:26.7109398Z"
+ },
+ {
+  "slug": "isles24-atlas-c6cpu",
+  "file": "isles24-atlas-c6cpu.py",
+  "title": "isles24-atlas-c6cpu",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:31:36.0083078Z"
+ },
+ {
+  "slug": "isles24-swell-c1",
+  "file": "isles24-swell-c1.py",
+  "title": "isles24-swell-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:00.1426105Z"
+ },
+ {
+  "slug": "isles24-swell-c0",
+  "file": "isles24-swell-c0.py",
+  "title": "isles24-swell-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:07.274175Z"
+ },
+ {
+  "slug": "isles24-swell-smoke",
+  "file": "isles24-swell-smoke.py",
+  "title": "isles24-swell-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:10.6221248Z"
+ },
+ {
+  "slug": "isles24-atlas-c6",
+  "file": "isles24-atlas-c6.py",
+  "title": "isles24-atlas-c6",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:13.1517563Z"
+ },
+ {
+  "slug": "isles24-atlas-c5",
+  "file": "isles24-atlas-c5.py",
+  "title": "isles24-atlas-c5",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:15.3094302Z"
+ },
+ {
+  "slug": "isles24-atlas-c4",
+  "file": "isles24-atlas-c4.py",
+  "title": "isles24-atlas-c4",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:17.1895595Z"
+ },
+ {
+  "slug": "isles24-atlas-c3",
+  "file": "isles24-atlas-c3.py",
+  "title": "isles24-atlas-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:19.2012783Z"
+ },
+ {
+  "slug": "isles24-atlas-c2",
+  "file": "isles24-atlas-c2.py",
+  "title": "isles24-atlas-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:21.6603549Z"
+ },
+ {
+  "slug": "isles24-atlas-c1",
+  "file": "isles24-atlas-c1.py",
+  "title": "isles24-atlas-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:23.9956043Z"
+ },
+ {
+  "slug": "isles24-atlas-c0",
+  "file": "isles24-atlas-c0.py",
+  "title": "isles24-atlas-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:26.0253609Z"
+ },
+ {
+  "slug": "isles24-atlas-smoke",
+  "file": "isles24-atlas-smoke.py",
+  "title": "isles24-atlas-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:28.1236705Z"
+ },
+ {
+  "slug": "isles24-im2-c3",
+  "file": "isles24-im2-c3.py",
+  "title": "isles24-im2-c3",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:30.5882017Z"
+ },
+ {
+  "slug": "isles24-im2-c2",
+  "file": "isles24-im2-c2.py",
+  "title": "isles24-im2-c2",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:32.3958477Z"
+ },
+ {
+  "slug": "isles24-im2-c1",
+  "file": "isles24-im2-c1.py",
+  "title": "isles24-im2-c1",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:34.7205035Z"
+ },
+ {
+  "slug": "isles24-im2-c0",
+  "file": "isles24-im2-c0.py",
+  "title": "isles24-im2-c0",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:37.4745381Z"
+ },
+ {
+  "slug": "isles24-cta-diag",
+  "file": "isles24-cta-diag.py",
+  "title": "isles24-cta-diag",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:42.6337941Z"
+ },
+ {
+  "slug": "isles24-im2-smoke",
+  "file": "isles24-im2-smoke.py",
+  "title": "isles24-im2-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:44.5548952Z"
+ },
+ {
+  "slug": "isles24-fingerprint",
+  "file": "isles24-fingerprint.py",
+  "title": "isles24-fingerprint",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:46.5441692Z"
+ },
+ {
+  "slug": "isles24-fp-smoke",
+  "file": "isles24-fp-smoke.py",
+  "title": "isles24-fp-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:48.6289776Z"
+ },
+ {
+  "slug": "isles24-v3-cases",
+  "file": "isles24-v3-cases.py",
+  "title": "isles24-v3-cases",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:50.9600063Z"
+ },
+ {
+  "slug": "isles24-v3-full",
+  "file": "isles24-v3-full.py",
+  "title": "isles24-v3-full",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:52.7685966Z"
+ },
+ {
+  "slug": "isles24-v3-smoke",
+  "file": "isles24-v3-smoke.py",
+  "title": "isles24-v3-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:54.9658007Z"
+ },
+ {
+  "slug": "isles24-diag",
+  "file": "isles24-diag.py",
+  "title": "isles24-diag",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:57.842141Z"
+ },
+ {
+  "slug": "isles24-v2-full",
+  "file": "isles24-v2-full.py",
+  "title": "isles24-v2-full",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:32:59.9018681Z"
+ },
+ {
+  "slug": "isles24-v2-smoke",
+  "file": "isles24-v2-smoke.py",
+  "title": "isles24-v2-smoke",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:33:02.6479804Z"
+ },
+ {
+  "slug": "isles24-render",
+  "file": "isles24-render.py",
+  "title": "isles24-render",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:33:25.0597174Z"
+ },
+ {
+  "slug": "isles24-tissue",
+  "file": "isles24-tissue.py",
+  "title": "isles24-tissue",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:36:26.5008437Z"
+ },
+ {
+  "slug": "isles24-probe",
+  "file": "isles24-probe.py",
+  "title": "isles24-probe",
+  "isPrivate": true,
+  "dataSources": [],
+  "lastRun": "2026-12-01T17:36:29.241673Z"
+ }
+]

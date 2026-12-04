@@ -1,0 +1,15 @@
+# code only: no data, outputs or credentials
+*.csv
+*.parquet
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.png
+*.pdf
+*.xlsx
+kernel_log.txt
+kaggle.json
+access_token
+.DS_Store
+__pycache__/
